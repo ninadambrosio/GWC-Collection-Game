@@ -10,9 +10,9 @@ const END = 1;
 let gameState = PLAY;
 /* PRELOAD LOADS FILES */
 function preload() {
-  backImg = loadImage("assets/pixelcity.jpg");
-  fallImg = loadImage("assets/droplet.png");
-  catchImg = loadImage("assets/umbrella.png");
+  backImg = loadImage("pixelcity.jpg");
+  fallImg = loadImage("droplet.png");
+  catchImg = loadImage("umbrella.png");
 }
 
 /* SETUP RUNS ONCE */
