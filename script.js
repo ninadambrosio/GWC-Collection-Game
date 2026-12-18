@@ -67,15 +67,15 @@ function draw_game() {
     fallObj.vel.y = random(3, 8);
   }
   //move catcher
-  if (kb.pressing("left")) {
-    catcher.vel.x = -8;
-  }
-  else if (kb.pressing("right")) {
-    catcher.vel.x = 8;
-  }
-  else {
-    catcher.vel.x = 0;
-  }
+if (keyIsDown(LEFT_ARROW)) {
+  catcher.vel.x = -8;
+}
+else if (keyIsDown(RIGHT_ARROW)) {
+  catcher.vel.x = 8;
+}
+else {
+  catcher.vel.x = 0;
+}
   //stop on sides
   if (catcher.x < 50) {
     catcher.x = 50;
