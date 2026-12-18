@@ -10,9 +10,9 @@ const END = 1;
 let gameState = PLAY;
 /* PRELOAD LOADS FILES */
 function preload() {
-  backImg = loadImage("pixelcity.jpg");
-  fallImg = loadImage("droplet.png");
-  catchImg = loadImage("umbrella.png");
+  backImg = loadImage("https://ninadambrosio.github.io/GWC-Collection-Game/pixelcity.jpg?v=3");
+  fallImg = loadImage("https://ninadambrosio.github.io/GWC-Collection-Game/droplet.png?v=3");
+  catchImg = loadImage("https://ninadambrosio.github.io/GWC-Collection-Game/umbrella.png?v=3");
 }
 
 /* SETUP RUNS ONCE */
